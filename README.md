@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**zhuhaopeng888/zhuhaopeng888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 嗨，我是 Judy！
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我是一名充满好奇心的学生，对科技世界抱有无限热情。我喜欢探索新的技术，学习编程知识，并享受将创意变为现实的过程。我相信科技的力量能够改变世界，也期待能为之贡献一份力量。
+
+## 我的座右铭
+
+> **好奇驱动学习，创新定义可能。**
+
+## 我的兴趣
+
+*   **编程语言**: Python, Java (学习中)
+*   **前端开发**: HTML, CSS, React, Vue (学习中)
+*   **数据科学**: 数据分析, 机器学习, 人工智能 (学习中)
+*   **开源项目**: 关注并学习优秀的开源项目
+*   **科技新闻**: 紧跟科技前沿动态
+
+## 我的项目 (敬请期待)
+
+目前我正在学习和积累经验，未来会在这里分享我的个人项目和学习成果。
+
+## 联系我
+
+欢迎通过以下方式与我交流：
+
+*   **GitHub**: [Judy](https://github.com/zhuhaopeng888) 
+
+---
+
+感谢您的访问！
